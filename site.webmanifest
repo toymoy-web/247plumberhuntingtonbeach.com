@@ -8,5 +8,5 @@
   ],
   "theme_color": "#0A4DA2",
   "background_color": "#ffffff",
-  "display": "standalone"
+  "display": "browser"
 }
